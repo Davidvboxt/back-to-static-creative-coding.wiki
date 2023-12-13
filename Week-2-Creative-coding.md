@@ -1,3 +1,7 @@
+
+<img width="662" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/6294fb13-0af3-4da8-9b08-7993ed0a8212">
+
+
 ## Inspiratie
 <img width="342" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/784bc818-6863-4e2c-9d66-a8c4309c08ce">
 

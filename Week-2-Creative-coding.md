@@ -16,7 +16,19 @@
 <img width="342" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/24888a2b-95ce-4a0c-bdee-39df53995284">
 <img width="436" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/76fa32af-5afb-4b90-aa89-f626489e5f3f">
 
+Bouwen
 
+'' js
+	@keyframes magicEffect {
+		0%,
+		100% {
+			opacity: 1;
+		}
+		50% {
+			opacity: 0.5;
+		}
+	}
+''
 ## Ontwerp
 
 ## Eind resultaat

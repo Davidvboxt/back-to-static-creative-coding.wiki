@@ -18,7 +18,7 @@
 
 Bouwen
 
-'' js
+```html
 	@keyframes magicEffect {
 		0%,
 		100% {
@@ -28,7 +28,8 @@ Bouwen
 			opacity: 0.5;
 		}
 	}
-''
+```
+
 ## Ontwerp
 
 ## Eind resultaat

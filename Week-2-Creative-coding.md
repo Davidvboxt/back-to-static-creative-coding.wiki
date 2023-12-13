@@ -13,6 +13,7 @@
 
 
 **Grid**: https://developer.mozilla.org/en-US/docs/Web/CSS/grid
+
 **Pinterest**: https://nl.pinterest.com/search/pins/?q=risoprint&rs=typed
 
 ## Ontwerp

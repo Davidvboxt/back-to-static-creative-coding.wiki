@@ -3,6 +3,11 @@
 
 
 ## Inspiratie
+**Grid**: https://developer.mozilla.org/en-US/docs/Web/CSS/grid
+
+**Pinterest**: https://nl.pinterest.com/search/pins/?q=risoprint&rs=typed
+
+
 <img width="342" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/784bc818-6863-4e2c-9d66-a8c4309c08ce">
 
 <img width="153" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/2995836d-106d-410b-a570-66a0d8d592cc">
@@ -11,10 +16,6 @@
 <img width="342" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/24888a2b-95ce-4a0c-bdee-39df53995284">
 <img width="436" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/76fa32af-5afb-4b90-aa89-f626489e5f3f">
 
-
-**Grid**: https://developer.mozilla.org/en-US/docs/Web/CSS/grid
-
-**Pinterest**: https://nl.pinterest.com/search/pins/?q=risoprint&rs=typed
 
 ## Ontwerp
 

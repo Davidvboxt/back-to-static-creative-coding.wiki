@@ -29,6 +29,13 @@ Bouwen
 		}
 	}
 ```
+```html
+	.color-layer1 {
+		background-color: rgba(255, 0, 0, 0.5);
+		transform: translate(2px, 2px);
+		animation: magicEffect 5s infinite;
+	}
+```
 
 ## Ontwerp
 

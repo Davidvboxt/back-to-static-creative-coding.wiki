@@ -39,4 +39,6 @@ Bouwen
 
 ## Ontwerp
 
+![schets week 2](https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/ef38b0d9-8311-4705-947c-8e3cb081ed7c)
+
 ## Eind resultaat

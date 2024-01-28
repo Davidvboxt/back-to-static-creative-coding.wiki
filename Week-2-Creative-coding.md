@@ -18,6 +18,8 @@
 
 Bouwen
 
+Door ervoor te zorgen dat het een magische effect krijgt geef ik 1 layer steeds een andere opacity waardoor de kleuren van elk layer door elkaar gemixt wordt. Dit zorgt voor een magisch effect
+
 ```html
 	@keyframes magicEffect {
 		0%,

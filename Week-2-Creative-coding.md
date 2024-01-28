@@ -42,3 +42,5 @@ Bouwen
 ![schets week 2](https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/ef38b0d9-8311-4705-947c-8e3cb081ed7c)
 
 ## Eind resultaat
+
+<img width="856" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/8ecb859a-dbb7-43ba-9117-ba68e5270618">

@@ -26,6 +26,14 @@ Door de titel te laten ademen moest ik iets gebruiken wat ervoor zorgt dat de te
 	}
 ```
 
+Omdat voor deze week het onderwerp kleur naar boven kwam leek het mij leuk om een voorbeeld van Koop zijn precentatie gebruiken. Namelijk van een ruis achtergrond een mooie creatie te maken. Door ruis namelijk een filter functie te geven kan je het designe naar keuze.
+
+``` css
+		background: radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0)),
+			url("data:image/svg+xml,%3Csvg viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+		filter: contrast(145%) brightness(650%) invert(100%);
+```
+
 ## Eind resultaat
 
 <img width="802" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/9586febf-39db-456a-8dea-285871000650">

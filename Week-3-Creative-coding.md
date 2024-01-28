@@ -11,6 +11,9 @@
 ## Ontwerp
 
 ## Bouwen
+
+Door de titel te laten ademen moest ik iets gebruiken wat ervoor zorgt dat de tekst van klein naar groter wordt. Hier komt transform scale goed in pas. Door keyframes met scaling te gebruiken blijft de titel groter en kleiner worden. Dit zorgt voor een adem effect.
+
 ```html
 	@keyframes breathe {
 		0%,
@@ -21,7 +24,7 @@
 			transform: scale(1.1);
 		}
 	}
-``
+```
 
 ## Eind resultaat
 

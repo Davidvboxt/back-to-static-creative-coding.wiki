@@ -9,7 +9,12 @@
 <img width="327" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/372b94d5-6406-453e-a7c3-fc00c304c77e">
 
 ## Ontwerp
+Hier ontwerp ik de bliksem animatie. Door de bliksem te laten verwijnen en tonen krijg ik een bliksem achtige animatie. Dit doe ik doormiddel van een opacity met keyframes
+
 <img width="872" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/f8261d92-1a81-4311-a2ee-74367c72b4b9">
+
+Door een adem effect te geven maak ik gebruik van scale. Dit zorgt ervoor dat de tekst groot word en dan weer klein. Nu lijkt het alsof het ademt. Dit doe ik doormiddel van keyframes.
+
 <img width="872" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/c571aaf4-e978-4794-963e-9fb057aba4ce">
 
 

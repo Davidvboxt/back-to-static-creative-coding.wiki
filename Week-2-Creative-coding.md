@@ -1,6 +1,9 @@
 
 <img width="662" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/6294fb13-0af3-4da8-9b08-7993ed0a8212">
 
+## Analyseren
+Wat is magie?
+Magie is de vermeende kunst van het manipuleren van de werkelijkheid met behulp van speciale objecten. Dus in anderen woorden is magie eigenlijk objecten die kunst beschrijven op een vreemde manier.
 
 ## Inspiratie
 **Grid**: https://developer.mozilla.org/en-US/docs/Web/CSS/grid

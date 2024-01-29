@@ -1,6 +1,11 @@
 
 <img width="720" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/8af24a33-f071-4fbf-81cf-6d40b94cb9f4">
 
+## Analyseren
+Wat is ademen?
+Het ademhalingsstelsel is het orgaansysteem bij de mens dat dient voor de gaswisseling: het uitwisselen van zuurstof en koolstofdioxide.
+
+De uitademing dient langer te zijn dan de inademing. Bij een ademhaling van zes keer per minuut duurt de inademing vier seconden en de uitademing zes seconden. 
 
 ## Inspiratie
 <img width="365" alt="image" src="https://github.com/Davidvboxt/back-to-static-creative-coding/assets/112856021/bc4f4196-e40a-4b78-9abe-c517f7fe50d6">

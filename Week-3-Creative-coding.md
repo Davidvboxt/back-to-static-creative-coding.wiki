@@ -27,7 +27,7 @@ Door een adem effect te geven maak ik gebruik van scale. Dit zorgt ervoor dat de
 
 ## Bouwen
 
-Door de titel te laten ademen moest ik iets gebruiken wat ervoor zorgt dat de tekst van klein naar groter wordt. Hier komt transform scale goed in pas. Door keyframes met scaling te gebruiken blijft de titel groter en kleiner worden. Dit zorgt voor een adem effect.
+Door de titel te laten ademen moest ik iets gebruiken wat ervoor zorgt dat de tekst van klein naar groter wordt. Hier komt transform scale goed in pas. Door keyframes met scaling te gebruiken blijft de titel groter en kleiner worden. Dit zorgt voor een adem effect. Omdat het gemiddelde mens ongeveer 4 seconde in en uit adem heb ik dit effect ook een duur van 4 seconde gegeven
 
 ```html
 	@keyframes breathe {
